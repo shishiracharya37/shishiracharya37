@@ -25,11 +25,11 @@
 
 ### 🌐 Connect
 <p align="center">
-  <a href="https://www.linkedin.com/in/unish06/" target="_blank">
+  <a href="https://www.linkedin.com/in/shishir-acharya-751092398?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
     <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" width="30" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:alinedtwins@gmail.com">
+  <a href="mailto:acharyashishir150@gmail.com">
     <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="30" alt="Gmail"/>
   </a>
   &nbsp;&nbsp;
